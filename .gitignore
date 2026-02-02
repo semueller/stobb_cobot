@@ -1,0 +1,10 @@
+__pycache__/
+
+.idea/
+**/.DS_Store
+
+*.pgf
+./ignore/*
+.venv/
+./plots/*
+./standalone_results/*

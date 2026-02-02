@@ -1,0 +1,24 @@
+[project]
+name = "cobot-tmlr"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "lime==0.2.0.1",
+    "llvmlite==0.46",
+    "matplotlib==3.10.8",
+    "numpy<2.0",
+    "pandas==2.3.3",
+    "scikit-learn==1.8.0",
+    "seaborn==0.13.2",
+    "sortedcontainers>=2.4.0",
+    "torch==2.1.0",
+    "tqdm==4.67.1",
+    "umap-learn~=0.5.6",
+    "weakconvexity",
+]
+
+
+[tool.uv.sources]
+weakconvexity = { git = "https://github.com/estadtlaender/wconv-py", rev = "7a93fd092a852d40f2c63523ca5b17de90128c3a" }
